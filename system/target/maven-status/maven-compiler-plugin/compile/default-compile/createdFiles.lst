@@ -1,0 +1,16 @@
+com\example\system\constant\SystemContant.class
+com\example\system\Controller\UserController.class
+com\example\system\Service\UserService.class
+com\example\system\pojo\VO\RegisterVo.class
+com\example\system\pojo\enrity\User.class
+com\example\system\Controller\PropertyController.class
+com\example\system\constant\PropertyType.class
+com\example\system\Mapper\PropertyMapper.class
+com\example\system\Service\PropertyService.class
+com\example\system\pojo\enrity\Property.class
+com\example\system\tool\MDutil.class
+com\example\system\Mapper\UserMapper.class
+com\example\system\SystemApplication.class
+com\example\system\Service\ServiceImpl\PropertyServiceImpl.class
+com\example\system\pojo\enrity\Result.class
+com\example\system\Service\ServiceImpl\UserServiceImpl.class

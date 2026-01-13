@@ -1,0 +1,22 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: ReBuildRecommendationSystem
+  datasource:
+    url: jdbc:mysql://localhost:3306/ReBulidRecommendationSystem?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8
+    hikari:
+      username: root
+      password: nyf
+      driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.example.system.Mapper
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0

@@ -1,0 +1,16 @@
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\constant\PropertyType.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\constant\SystemContant.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Controller\PropertyController.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Controller\UserController.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Mapper\PropertyMapper.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Mapper\UserMapper.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\pojo\enrity\Property.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\pojo\enrity\Result.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\pojo\enrity\User.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\pojo\VO\RegisterVo.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Service\PropertyService.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Service\ServiceImpl\PropertyServiceImpl.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Service\ServiceImpl\UserServiceImpl.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\Service\UserService.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\SystemApplication.java
+E:\coding\earnRMB\TestRebuildRecommendationSystem\system\src\main\java\com\example\system\tool\MDutil.java
